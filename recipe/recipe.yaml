@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: 2.2.5
+  version: "2.2.6"
 
 package:
   name: kaggle
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/k/kaggle/kaggle-${{ version }}.tar.gz
-  sha256: edb4298fbfddbdfcf020072a8971bd335e247191ebb4ab70ee4c6d30f6ecb9fa
+  sha256: b791a0b238e7fb542695ac303d84f7a72919bb8a5d5c95c0232e4bbefa73649d
 
 build:
   number: 0
@@ -27,7 +27,7 @@ requirements:
   run:
     - python >=${{ python_min }}
     - bleach
-    - kagglesdk >=0.1.38,<1.0
+    - kagglesdk >=0.1.40,<1.0
     - python-slugify
     - requests
     - python-dateutil
